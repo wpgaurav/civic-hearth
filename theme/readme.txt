@@ -3,7 +3,7 @@ Contributors: gauravtiwari
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -76,6 +76,11 @@ The theme uses an original implementation of its civic visual direction. No refe
 screenshot.png is an actual theme rendering using original example content. It contains no third-party photography or commercial logos.
 
 == Changelog ==
+
+= 1.0.1 =
+* Store download: every site now sees new Civic Hearth versions under Dashboard > Updates and Appearance > Themes, with or without a license key. Without an active key the update shows "Activate your Civic Hearth license to update" with a link to Appearance > Civic Hearth License, and installing it stops with that message instead of "Update package not available".
+* Store download: sites without a key check for new versions with only the product id and installed version; automatic updates skip an update that has no package; the license screen shows the latest version.
+* The WordPress.org build has no changes apart from the version number.
 
 = 1.0.0 =
 * Initial hybrid theme release.
